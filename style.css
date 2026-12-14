@@ -1,0 +1,17 @@
+:root{color-scheme:dark;font-family:system-ui,Segoe UI,sans-serif;background:#101820;color:#edf3f4}
+*{box-sizing:border-box}body{margin:0;padding:24px}.shell{max-width:1050px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}h1{margin:0;font-size:28px}header p,.hint,footer{color:#9db0b4;margin:4px 0}
+.status{display:flex;align-items:center;gap:8px;color:#b8c8ca}.status span:first-child{width:9px;height:9px;border-radius:50%;background:#e0a43b}
+.panel{background:#1a2830;border:1px solid #31434b;border-radius:14px;padding:18px;margin-bottom:18px}
+h2{font-size:17px;margin:0 0 12px}label{display:block;font-size:14px;color:#c5d3d5;margin:10px 0}
+input,textarea{display:block;width:100%;margin-top:6px;background:#0f1a20;color:#edf3f4;border:1px solid #435860;border-radius:8px;padding:10px;font:inherit}
+textarea{resize:vertical;font:12px ui-monospace,monospace}
+button{border:0;border-radius:8px;background:#53b78a;color:#092018;padding:10px 14px;font-weight:700;cursor:pointer}
+button:hover{filter:brightness(1.08)}button:disabled{opacity:.45;cursor:not-allowed}.secondary{background:#314750;color:#eaf3f3}.small{padding:7px 10px;font-size:12px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}.divider{height:1px;background:#31434b;margin:16px 0}.hint{font-size:12px;line-height:1.5}
+.game-wrap{background:#1a2830;border:1px solid #31434b;border-radius:14px;padding:12px;overflow:hidden}
+.game-top{display:flex;justify-content:space-between;align-items:center;color:#b8c8ca;font-size:13px;margin-bottom:10px}
+canvas{display:block;width:100%;height:auto;aspect-ratio:8/5;background:#6eaa59;border-radius:8px;image-rendering:pixelated}
+.mobile-controls{display:none;justify-content:space-between;align-items:center;padding-top:12px}.mobile-controls div{display:flex;gap:8px}.mobile-controls button{width:48px;height:44px}
+footer{font-size:12px;text-align:center;margin:14px}
+@media(max-width:650px){body{padding:10px}.panel{padding:12px}.mobile-controls{display:flex}.game-top{font-size:11px}}

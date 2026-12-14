@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LAN Walk — Web Multiplayer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div><h1>LAN Walk</h1><p>Small multiplayer world</p></div>
+      <div class="status"><span id="dot"></span><span id="status">Offline</span></div>
+    </header>
+
+    <section class="panel setup" id="setup">
+      <label>Nama pemain <input id="playerName" maxlength="16" placeholder="Player" autocomplete="nickname"></label>
+      <div class="actions">
+        <button id="saveProfile">Simpan nama</button>
+        <button class="secondary" id="createRoom">Buat room (Host)</button>
+      </div>
+      <div class="divider"></div>
+      <h2>Join room</h2>
+      <label>Offer dari Host <textarea id="offerInput" rows="4" placeholder="Tempel kode Offer dari Host di sini"></textarea></label>
+      <button id="joinRoom">Buat Answer</button>
+      <label>Answer untuk Host <textarea id="answerOutput" rows="4" readonly placeholder="Answer akan muncul di sini"></textarea></label>
+      <button class="secondary" id="copyAnswer">Salin Answer</button>
+      <p class="hint">Cara manual: Host buat Offer → kirim ke Client → Client buat Answer → kirim kembali ke Host → Host memasukkan Answer.</p>
+      <div class="divider"></div>
+      <label>Answer dari Client (khusus Host) <textarea id="hostAnswer" rows="4" placeholder="Tempel Answer dari Client di sini"></textarea></label>
+      <button id="applyAnswer">Hubungkan Client ke Host</button>
+      <p class="hint">Untuk pemain tambahan, Host perlu membuat koneksi terpisah per pemain. Prototipe ini mendukung satu Client.</p>
+    </section>
+
+    <section class="game-wrap">
+      <div class="game-top">
+        <span>WASD / tombol panah untuk bergerak</span>
+        <button class="secondary small" id="disconnect">Putuskan koneksi</button>
+      </div>
+      <canvas id="game" width="960" height="600" aria-label="Dunia game"></canvas>
+      <div class="mobile-controls" aria-label="Kontrol sentuh">
+        <button data-dir="up">▲</button>
+        <div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div>
+      </div>
+    </section>
+    <footer>Posisi pemain lain dikirim melalui WebRTC DataChannel. Tidak ada server gameplay.</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
